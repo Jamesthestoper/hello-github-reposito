@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balagbag Hosting</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090d16;color:#f5f7fb;font-family:Arial,sans-serif}
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:230px;background:#101725;padding:25px 18px;border-right:1px solid #263248}
+.logo{font-size:21px;font-weight:800;color:#67e8f9;margin-bottom:38px}
+.nav{display:block;padding:13px;margin:8px 0;color:#aebbd0;text-decoration:none;border-radius:9px}
+.nav.active,.nav:hover{background:#1d2b40;color:white}
+main{margin-left:230px;padding:35px;max-width:1300px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+h1{margin:0;font-size:28px}
+.muted{color:#91a0b8}
+.pill{background:#12372e;color:#6ee7b7;padding:8px 12px;border-radius:20px;font-size:12px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:28px 0}
+.card{background:#111b2b;border:1px solid #26364d;border-radius:14px;padding:22px}
+.card small{color:#91a0b8}
+.number{font-size:30px;font-weight:800;margin-top:12px}
+.panel{background:#111b2b;border:1px solid #26364d;border-radius:14px;padding:22px;margin-top:18px}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+button{border:0;border-radius:8px;padding:11px 16px;background:#0891b2;color:white;font-weight:bold;cursor:pointer}
+button:hover{background:#0e7490}
+.bot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:17px 0;border-bottom:1px solid #263248}
+.status{color:#fbbf24;font-size:13px}
+footer{margin-top:35px;color:#718096;font-size:12px}
+@media(max-width:750px){.sidebar{position:static;width:auto;padding:16px}.logo{margin-bottom:10px}main{margin:0;padding:20px}.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="logo">BALAGBAG HOSTING</div>
+  <a class="nav active" href="#">⌂ Dashboard</a>
+  <a class="nav" href="#">▣ My Bots</a>
+  <a class="nav" href="#">▤ File Manager</a>
+  <a class="nav" href="#">⌘ Console</a>
+  <a class="nav" href="#">⚙ Settings</a>
+</aside>
+<main>
+  <div class="top">
+    <div>
+      <h1>Dashboard</h1>
+      <p class="muted">Welcome to Balagbag Hosting.</p>
+    </div>
+    <span class="pill">● PANEL ONLINE</span>
+  </div>
+
+  <section class="cards">
+    <div class="card"><small>Total Servers</small><div class="number">0</div></div>
+    <div class="card"><small>Running Servers</small><div class="number">0</div></div>
+    <div class="card"><small>Account Plan</small><div class="number">Free</div></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <div><h2>My Servers</h2><p class="muted">Manage your hosted bots</p></div>
+      <button onclick="alert('Bot creation will be enabled after backend setup.')">+ Create Server</button>
+    </div>
+    <div class="bot">
+      <div><strong>No servers yet</strong><p class="muted">Create your first server after backend setup.</p></div>
+      <span class="status">● Not deployed</span>
+    </div>
+  </section>
+  <footer>Balagbag Hosting • Control Panel Preview</footer>
+</main>
+</body>
+</html>
